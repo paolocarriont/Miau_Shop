@@ -1,0 +1,81 @@
+.Producto_Contenido_Productos, .Producto_Contenido_Producto {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+
+    border-radius: 8px;
+}
+
+.Producto_Elemento_Productos, .Producto_Elemento_Producto {
+    width: 100%;
+
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 14px;
+    padding-right: 14px;
+
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.Producto_Imagen_Productos, .Producto_Imagen_Producto {
+    aspect-ratio: 1/1;
+
+    padding: 0px;
+
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.Producto_Descripcion_Productos {
+    display: none;
+}
+
+.Producto_Descripcion_Producto {
+    display: flex;
+}
+
+.Boton_Ver_Mas_Contenedor_Productos {
+    display: flex;
+}
+
+.Boton_Ver_Mas_Contenedor_Productos div{
+    cursor: pointer;
+}
+
+.Boton_Ver_Mas_Contenedor_Producto {
+    display: none;
+}
+
+.Boton_Etapa_Venta_Contenedor_Productos, .Boton_Etapa_Venta_Contenedor_Producto {
+    padding-top: 12px;
+    padding-bottom: 12px;
+
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.Boton_Etapa_Venta_Productos, .Boton_Etapa_Venta_Producto {
+    width: 100%;
+    
+    padding-top: 8px;
+    padding-bottom: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+
+    border-radius: 4px;
+}

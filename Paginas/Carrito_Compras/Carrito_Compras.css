@@ -1,0 +1,25 @@
+.Boton_Comprar_Productos_Contenedor {
+    width: 100%;
+
+    padding-top: 54px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Boton_Comprar_Productos {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 52px;
+    padding-right: 52px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 6px;
+}

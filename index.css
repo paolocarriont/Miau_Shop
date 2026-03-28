@@ -1,0 +1,28 @@
+body {
+    box-sizing: border-box;
+    margin: 0px;
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 10px;
+    row-gap: 60px;
+
+    background-color: #F5F1E8;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (min-width: 500px) {
+    body {
+        grid-template-columns: repeat(8, 1fr);
+        column-gap: 20px;
+    } 
+}
+
+@media (min-width: 1000px) {
+    body {
+        grid-template-columns: repeat(12, 1fr);
+        column-gap: 30px;
+    } 
+}

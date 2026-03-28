@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Barra de navegacion */
+
+.Barra_Navegacion_Contenido {
+    grid-column: 1/-1;
+    width: 100%;
+    height: 60px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+
+    font-size: 14px;
+}
+
+.Elemento_Barra_Navegacion {
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Logo empresa */
+
+.Logo_Empresa_Contenedor_Barra_Navegacion {
+    height: 100%;
+    margin-left: 20px;
+    margin-right: auto;
+}
+
+/* Iniciar sesion */
+
+.Boton_Iniciar_Sesion_Contenedor {
+    margin-left: auto;
+    margin-right: 8px;
+}
+
+/* Crear cuenta */
+
+.Boton_Crear_Cuenta_Contenedor {
+    margin-right: 20px;
+}
+
+/* Iniciar sesion - Crear cuenta */
+
+.Boton_Usuario_No_Iniciar_Sesion {
+    height: 30px;
+
+    padding-left: 8px;
+    padding-right: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 8px;
+
+    display: none;
+}
+
+/* Carrito de compras */
+
+.Boton_Carrito_Compras_Contenedor {
+    margin-left: auto;
+    margin-right: 28px;
+}
+
+.Boton_Carrito_Compras {
+    background-image: url("../../Imagenes/Carrito_Compras.png");
+    background-size: 70%;
+}
+
+.Boton_Carrito_Compras:hover {
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 50%;
+}
+
+/* Perfil de usuario */
+
+.Boton_Perfil_Usuario_Contenedor {
+    margin-right: 20px;
+}
+
+.Boton_Perfil_Usuario {
+    background-image: url("../../Imagenes/Foto_Perfil_Usuario.png");
+    background-size: 100%;
+}
+
+/* Carrito de compras - Perfil de usuario */
+
+.Boton_Usuario_Iniciar_Sesion {
+    width: 32px;
+    height: 32px;
+
+    background-position: center;
+    background-repeat: no-repeat;
+}
